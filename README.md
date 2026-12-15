@@ -18,8 +18,8 @@ data quality, make the dataset consistent, and prepare it for analysis.
 Add the original dataset source link and the OneDrive link to your
 cleaned Excel workbook here.
 
--   **Original Dataset Source:** ![Raw Data](image/row_data.png)
--   **Cleaned Excel File:** ![Raw Data](image/cleaned_data.png)
+-   **Original Dataset Source:** ![Row data](Image/row_data.png)
+-   **Cleaned Excel File:** ![Cleaned data](Image/cleaned_data.png)
 
 ## 3. Data Cleaning Process
 
@@ -97,8 +97,8 @@ The cleaned dataset can be explored to answer these questions:
 Add screenshots from your Excel workbook to show the dataset before and
 after cleaning.
 
--   **Before cleaning:** ![Raw Data](image/row_data.png)
--   **After cleaning:** ![Raw Data](image/cleaned_data.png)
+-   **Before cleaning:** ![Row data](Image/row_data.png)
+-   **After cleaning:** ![Cleaned data](Image/cleaned_data.png)
 
 ## 7. Conclusion
 
