@@ -61,7 +61,7 @@ Enter a Show ID in cell **H15** to retrieve its details. Example for `s1`:
 | Rating | PG-13 |
 | Release era | Recent (2020+) |
  
-<!-- Add formula sheet screenshot: ![Formula sheet](Images/formulas.png) -->
+![Formula sheet](Images/formulas.png)
  
 ## Pivot Table Analysis
  
@@ -100,7 +100,7 @@ Releases peaked in **2018** (1,147 titles), followed by 2017 (1,032) and 2019 (1
  
 **TV-MA** is the largest category with 3,207 titles (36.4% of the catalog), followed by **TV-14** with 2,160 (24.5%). Together they make up 60.9% of all titles, or 63.5% of the top eight ratings.
  
-<!-- Add pivot table screenshot: ![Pivot tables](Images/pivot-tables.png) -->
+![Pivot tables](Images/pivot-tables.png)
  
 ## Key Insights
  
